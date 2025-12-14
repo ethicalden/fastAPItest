@@ -1,0 +1,5 @@
+id,title,tags,status
+doc_1,First document,"alpha;finance",new
+doc_2,Second document,"beta;legal",new
+doc_3,Third document,"alpha;legal",archived
+
